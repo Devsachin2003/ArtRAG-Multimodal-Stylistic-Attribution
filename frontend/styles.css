@@ -1,0 +1,7 @@
+body{font-family:system-ui,Segoe UI,Roboto,Helvetica,Arial,sans-serif;margin:24px}
+main{max-width:900px;margin:0 auto}
+#controls{display:flex;gap:12px;align-items:center}
+#status{margin-left:8px;color:#666}
+#result{margin-top:18px}
+pre{background:#f7f7f7;border:1px solid #eee;padding:12px;overflow:auto}
+button{padding:8px 12px;border-radius:6px;border:1px solid #ccc;background:#fff}

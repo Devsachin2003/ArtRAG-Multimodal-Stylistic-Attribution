@@ -1,0 +1,194 @@
+[
+  {
+    "id": "style_cross_hatching",
+    "type": "style",
+    "movement": "Renaissance drawing",
+    "artist": "general",
+    "title": "Cross-hatching and parallel hatching",
+    "text": "Cross-hatching is a drawing technique using layered sets of parallel lines at varying angles to build tonal value without continuous shading. It is characteristic of Renaissance and academic figure studies, engravings after Dürer, and preparatory sketches where form is constructed through line density rather than blended tone. Strong cross-hatching often signals draftsmanship training, metalpoint or pen-and-ink workflows, and Northern European graphic traditions. Artists such as Albrecht Dürer and Michelangelo employed systematic hatching to model volume on paper."
+  },
+  {
+    "id": "style_contour_line",
+    "type": "style",
+    "movement": "Modern drawing",
+    "artist": "general",
+    "title": "Contour and blind contour drawing",
+    "text": "Contour drawing emphasizes the outline and visible edges of a subject, often with continuous, unbroken lines that track the artist's gaze. Blind contour exercises suppress peeking at the paper, producing expressive, distorted proportions valued in modernist pedagogy. Visual cues include single-weight ink lines, minimal interior modeling, and emphasis on silhouette over chiaroscuro. Associated with Henri Matisse's economical line and Egon Schiele's nervously angular figure studies."
+  },
+  {
+    "id": "artist_rembrandt",
+    "type": "artist",
+    "movement": "Dutch Golden Age",
+    "artist": "Rembrandt van Rijn",
+    "title": "Rembrandt — chiaroscuro and etching",
+    "text": "Rembrandt (1606–1669) is associated with dramatic chiaroscuro, warm earth palettes, and loose, expressive brushwork in late portraits. His etchings employ varied line weight, drypoint burr, and selective wiping. Visual retrieval cues: golden-brown grounds, raking light on faces, impasto highlights on jewelry and fabric, and psychologically intimate bust-length compositions. Group scenes such as The Night Watch show dynamic tenebrism and layered narrative staging."
+  },
+  {
+    "id": "artist_caravaggio",
+    "type": "artist",
+    "movement": "Baroque",
+    "artist": "Caravaggio",
+    "title": "Caravaggio — tenebrism and naturalism",
+    "text": "Michelangelo Merisi da Caravaggio (1571–1610) pioneered extreme tenebrism: figures emerge from near-black backgrounds under harsh, theatrical light. His naturalism favors ordinary models, unidealized flesh, and crisp cast shadows. Brushwork is often direct and economical on canvas. Stylistic markers include single strong light source, high contrast, still-life detail in foreground, and psychologically charged biblical narratives set in contemporary Roman street dress."
+  },
+  {
+    "id": "movement_impressionism",
+    "type": "movement",
+    "movement": "Impressionism",
+    "artist": "general",
+    "title": "Impressionism — broken color and plein air",
+    "text": "Impressionism (1860s–1880s) favors visible brushstrokes, high-key outdoor light, and optical color mixing rather than smooth academic finish. Subjects include leisure, urban modernity, and atmospheric effects. Palette tends toward violets, blues, and sunlit yellows with avoided black shadows. Compare to Claude Monet's serial haystacks and water lilies, Pierre-Auguste Renoir's feathery flesh tones, and Camille Pissarro's structured rural landscapes. En plein air execution is a defining workflow."
+  },
+  {
+    "id": "movement_cubism",
+    "type": "movement",
+    "movement": "Cubism",
+    "artist": "general",
+    "title": "Cubism — fractured planes and multiple viewpoints",
+    "text": "Cubism (1907–1920s), led by Pablo Picasso and Georges Braque, fractures objects into geometric facets and presents multiple viewpoints simultaneously. Early Analytic Cubism uses muted ochres, grays, and browns with shallow space; Synthetic Cubism introduces collage, papier collé, and brighter patterns. Visual cues: shattered contours, ambiguous figure-ground, letters and newspaper fragments, and denial of single-point perspective. Influential for abstract art and computational shape decomposition."
+  },
+  {
+    "id": "movement_baroque",
+    "type": "movement",
+    "movement": "Baroque",
+    "artist": "general",
+    "title": "Baroque — dynamism, drama, and ornament",
+    "text": "The Baroque period (c. 1600–1750) emphasizes movement, emotional intensity, rich color, and grandeur in service of Counter-Reformation and absolutist patronage. Compositions often use diagonal axes, foreshortening, and illusionistic ceiling frescoes (quadratura). Materials include oil on canvas at large scale, gilded sculpture, and marble. Beyond Caravaggio, note Peter Paul Rubens's Rubenesque figures and swirling energy, and Gian Lorenzo Bernini's theatrical marble drapery."
+  },
+  {
+    "id": "movement_ukiyo_e",
+    "type": "movement",
+    "movement": "Ukiyo-e",
+    "artist": "general",
+    "title": "Ukiyo-e — Japanese woodblock prints",
+    "text": "Ukiyo-e ('pictures of the floating world') flourished in Edo-period Japan (17th–19th centuries) as woodblock prints depicting kabuki actors, courtesans, landscapes, and folklore. Flat areas of color, bold outlines, and asymmetrical compositions characterize the style. Katsushika Hokusai's Thirty-Six Views of Mount Fuji and Utagawa Hiroshige's travel series influenced European Impressionists. Technical cues: visible key-block lines, gradation bokashi, and decorative pattern fills in garments."
+  },
+  {
+    "id": "artist_van_gogh",
+    "type": "artist",
+    "movement": "Post-Impressionism",
+    "artist": "Vincent van Gogh",
+    "title": "Van Gogh — expressive brushwork and color",
+    "text": "Vincent van Gogh (1853–1890) is known for thick impasto, rhythmic directional brushstrokes, and intense spectral color. Cypresses, wheat fields, and night skies rendered with swirling motion are signature motifs. Palette often pairs complementary oranges and blues, yellows and violets. Psychological intensity is conveyed through exaggerated mark-making rather than academic finish. Arles period works show high saturation under Provençal light."
+  },
+  {
+    "id": "artist_monet",
+    "type": "artist",
+    "movement": "Impressionism",
+    "artist": "Claude Monet",
+    "title": "Monet — atmosphere and serial observation",
+    "text": "Claude Monet (1840–1926) pursued fleeting atmospheric conditions through serial paintings of the same motif under different light. Water lilies, Rouen Cathedral facades, and haystacks demonstrate loose, fragmented brushwork and interest in reflection and mist. Color shadows tend toward violet and blue rather than black. Late works approach abstraction with soft-focus surfaces and large-format immersive panels at Giverny."
+  },
+  {
+    "id": "artist_picasso",
+    "type": "artist",
+    "movement": "Cubism",
+    "artist": "Pablo Picasso",
+    "title": "Picasso — Cubism and primitivist influence",
+    "text": "Pablo Picasso (1881–1973) co-founded Cubism and continually reinvented style across Blue, Rose, Classical, and Surrealist phases. Les Demoiselles d'Avignon (1907) fractures Iberian and African-influenced masks with harsh angular bodies. Visual retrieval cues for Cubist works: faceted faces, simultaneous profile and frontal views, collage elements, and restricted earth-tone palettes in analytic phases."
+  },
+  {
+    "id": "artist_kahlo",
+    "type": "artist",
+    "movement": "Surrealism / Mexican modernism",
+    "artist": "Frida Kahlo",
+    "title": "Frida Kahlo — symbolic self-portraiture",
+    "text": "Frida Kahlo (1907–1954) produced intensely personal self-portraits blending Mexican folk symbolism, Surrealist dream imagery, and precise folk-art detail. Recurring motifs: monkeys, thorn necklaces, broken columns, Tehuana dress, and lush botanical backgrounds. Surfaces are often smooth with fine brush detail rather than heavy impasto. Emotional narrative and autobiographical allegory dominate over academic perspective."
+  },
+  {
+    "id": "style_impasto",
+    "type": "style",
+    "movement": "general",
+    "artist": "general",
+    "title": "Impasto — thick paint application",
+    "text": "Impasto is the technique of laying paint on thickly so brush or palette-knife strokes remain visible, creating physical texture and catching light. It is prominent in Rembrandt's highlights, Van Gogh's rhythmic strokes, and Abstract Expressionists such as Willem de Kooning. Impasto signals direct, gestural execution and can amplify emotional intensity. Oil and acrylic are typical media; drying time and medium additives affect peak retention."
+  },
+  {
+    "id": "style_watercolor",
+    "type": "style",
+    "movement": "general",
+    "artist": "general",
+    "title": "Watercolor — transparent washes",
+    "text": "Watercolor painting uses water-soluble pigments with transparent washes that allow paper white to luminize highlights. Characteristics include soft edges, granulation, blooming wet-into-wet effects, and reserved whites rather than opaque body white (though gouache hybridizes). Common in botanical illustration, J.M.W. Turner's atmospheric landscapes, and field sketches. Stylistic cues: paper texture visible, layered glaze, and fluid accidental marks."
+  },
+  {
+    "id": "style_silverpoint",
+    "type": "style",
+    "movement": "Renaissance",
+    "artist": "general",
+    "title": "Silverpoint — metal stylus drawing",
+    "text": "Silverpoint drawing uses a silver stylus on prepared ground (gesso, bone, or clay-coated paper), leaving fine gray lines that cannot be erased easily. Lines are delicate, uniform, and gain warmth as silver tarnishes. Associated with Renaissance masters including Leonardo da Vinci and Albrecht Dürer for preparatory studies. Requires meticulous planning; cross-hatching builds tone gradually without smudging."
+  },
+  {
+    "id": "movement_surrealism",
+    "type": "movement",
+    "movement": "Surrealism",
+    "artist": "general",
+    "title": "Surrealism — dream imagery and automatism",
+    "text": "Surrealism (1920s–1940s) explores the unconscious, dream logic, and irrational juxtaposition. Techniques include automatism, frottage, and decalcomania. Salvador Dalí's hyperreal dreamscapes, René Magritte's conceptual paradoxes, and Max Ernst's textured forests are key references. Visual cues: impossible scale, melting forms, desert horizons, and photographic illusionism applied to fantastic subjects."
+  },
+  {
+    "id": "movement_expressionism",
+    "type": "movement",
+    "movement": "Expressionism",
+    "artist": "general",
+    "title": "Expressionism — distorted form for emotion",
+    "text": "Expressionism (early 20th century) distorts color and form to convey inner emotional states rather than optical realism. Die Brücke artists (Ernst Ludwig Kirchner) use jarring hues and angular figures; Der Blaue Reiter (Wassily Kandinsky) pushes toward abstraction. Edvard Munch's The Scream exemplifies swirling linear anxiety. Woodcut prints with bold flat areas are a common graphic extension."
+  },
+  {
+    "id": "artist_durer",
+    "type": "artist",
+    "movement": "Northern Renaissance",
+    "artist": "Albrecht Dürer",
+    "title": "Dürer — engraving and precise line",
+    "text": "Albrecht Dürer (1471–1528) combined Northern detail with Italian perspective theory. His engravings and woodcuts show meticulous parallel hatching, complex tonal systems, and symbolic richness (Melencolia I, Knight, Death and the Devil). Watercolor nature studies demonstrate early scientific observation. Retrieval cues: microscopic line control, monogram AD, and integration of text within prints."
+  },
+  {
+    "id": "artist_michelangelo",
+    "type": "artist",
+    "movement": "High Renaissance",
+    "artist": "Michelangelo",
+    "title": "Michelangelo — figure and fresco",
+    "text": "Michelangelo Buonarroti (1475–1564) excelled in marble sculpture, monumental fresco (Sistine Chapel ceiling), and powerful figure drawing. The male nude in torsion, muscular anatomy, and terribilità define his style. Drawings often use sculptural cross-hatching to model heroic bodies. Compositions emphasize central mass, diagonal tension, and architectonic framing of human form."
+  },
+  {
+    "id": "movement_pop_art",
+    "type": "movement",
+    "movement": "Pop Art",
+    "artist": "general",
+    "title": "Pop Art — mass media and commercial imagery",
+    "text": "Pop Art (1950s–1960s) appropriates advertising, comics, and consumer goods. Andy Warhol's screen-printed repetition, Roy Lichtenstein's Ben-Day dots, and Richard Hamilton's collages blur high art and popular culture. Visual cues: flat color fields, bold outlines, mechanical reproduction aesthetics, and ironic commentary on commodity culture. Screen printing and acrylic are typical media."
+  },
+  {
+    "id": "movement_abstract_expressionism",
+    "type": "movement",
+    "movement": "Abstract Expressionism",
+    "artist": "general",
+    "title": "Abstract Expressionism — gesture and field",
+    "text": "Abstract Expressionism (1940s–1950s, New York) encompasses gestural action painting (Jackson Pollock's dripped allover fields) and color-field painting (Mark Rothko's stacked luminous rectangles). Scale is often mural-sized; process and physicality are content. Pollock's poured enamel lines, Willem de Kooning's slashed figures, and Barnett Newman's zips exemplify diverse branches united by abstraction and existential seriousness."
+  },
+  {
+    "id": "style_chiaroscuro",
+    "type": "style",
+    "movement": "Baroque / Renaissance",
+    "artist": "general",
+    "title": "Chiaroscuro — light-dark modeling",
+    "text": "Chiaroscuro is the use of strong contrasts between light and dark to model three-dimensional form and direct attention. Leonardo da Vinci softened transitions (sfumato); Caravaggio pushed high-contrast tenebrism. In drawing, chiaroscuro may be achieved with chalk on toned paper (chiaroscuro drawing) using white heightening. Retrieval terms: dramatic spotlight, volumetric modeling, sfumato, tenebrism."
+  },
+  {
+    "id": "artist_hokusai",
+    "type": "artist",
+    "movement": "Ukiyo-e",
+    "artist": "Katsushika Hokusai",
+    "title": "Hokusai — landscape woodblocks",
+    "text": "Katsushika Hokusai (1760–1849) produced iconic Japanese woodblock landscapes including The Great Wave off Kanagawa. Compositions use bold Prussian blue, flattened planes, and framing devices (Mount Fuji in distance). Line is calligraphic and economical; weather and water are stylized with repeating patterns. Influenced Japonisme in Europe and Impressionist color choices."
+  },
+  {
+    "id": "movement_renaissance",
+    "type": "movement",
+    "movement": "Renaissance",
+    "artist": "general",
+    "title": "Renaissance — perspective and humanism",
+    "text": "The Italian Renaissance (14th–16th centuries) revives classical antiquity, linear perspective, anatomical study, and humanist themes. Florence and Rome dominate with oil and fresco techniques. Leonardo's sfumato, Raphael's harmonious composition, and Botticelli's linear grace are benchmarks. Northern Renaissance adds oil glazing detail (Jan van Eyck). Drawing from life and mathematical perspective are core pedagogical pillars."
+  }
+]
